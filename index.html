@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>30-Day Gut Routine Tracker: log supplements, sleep and digestion</title>
+<meta name="description" content="A free 30-day tracker for a new supplement routine. Tick off each day, rate sleep and digestion from 1 to 5, add notes, then print it or save a CSV. Works offline, stays in your browser.">
+<link rel="canonical" href="https://biomixa.github.io/30-day-gut-routine-tracker/">
+<meta name="theme-color" content="#f7f3ea">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BIOMIXA">
+<meta property="og:title" content="30-Day Gut Routine Tracker">
+<meta property="og:description" content="A free 30-day tracker for a new supplement routine. Tick off each day, rate sleep and digestion from 1 to 5, add notes, then print it or save a CSV. Works offline, stays in your browser.">
+<meta property="og:url" content="https://biomixa.github.io/30-day-gut-routine-tracker/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,700&display=swap">
+<link rel="stylesheet" href="bmx.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "30-Day Gut Routine Tracker",
+ "url": "https://biomixa.github.io/30-day-gut-routine-tracker/",
+ "description": "A free 30-day tracker for a new supplement routine. Tick off each day, rate sleep and digestion from 1 to 5, add notes, then print it or save a CSV. Works offline, stays in your browser.",
+ "applicationCategory": "HealthApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "isAccessibleForFree": true,
+ "inLanguage": "en-US",
+ "license": "https://opensource.org/licenses/MIT",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "author": {
+  "@type": "Organization",
+  "name": "BIOMIXA",
+  "url": "https://biomixa.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "BIOMIXA",
+  "url": "https://biomixa.com/"
+ }
+}
+</script>
+</head>
+<body>
+<a class="bmx-skip" href="#tool">Skip to the tool</a>
+<header class="bmx-wrap bmx-bar bmx-noprint">
+  <a class="bmx-logo" href="https://biomixa.com/" aria-label="BIOMIXA home"><img src="favicon.svg" width="30" height="30" alt="">BIOMIXA</a>
+  <a href="https://biomixa.com/blogs/news">Colostrum guides</a>
+</header>
+<main>
+<div class="bmx-wrap bmx-hero">
+  <h1>30-Day Gut Routine Tracker</h1>
+  <p class="bmx-lead">Starting a supplement, a new breakfast or a fiber habit? Log it for 30 days: did you take it, how did you sleep, how was your digestion. A month of notes tells you more than memory does.</p>
+</div>
+
+<div class="bmx-wrap bmx-section" id="tool">
+  <div class="bmx-card bmx-field bmx-noprint">
+    <div class="bmx-nums">
+      <label class="bmx-num"><span>What you are tracking</span><span class="bmx-inp"><input type="text" id="what" maxlength="60" placeholder="e.g. colostrum, 1 serving before breakfast"></span></label>
+      <label class="bmx-num"><span>Day 1 is</span><span class="bmx-inp"><input type="date" id="start"></span></label>
+    </div>
+    <p class="bmx-hint">Saved automatically in this browser only. Nothing is sent anywhere. Clearing your browser data clears the log, so save a CSV now and then.</p>
+  </div>
+
+  <section class="bmx-out" style="position:static;margin-bottom:20px" aria-labelledby="sum-h">
+    <h2 class="bmx-kicker" id="sum-h">So far</h2>
+    <p class="bmx-big" id="s-big">0 of 30 days</p>
+    <p class="bmx-sub" id="s-sub">Tick a day once you have taken it.</p>
+    <dl class="bmx-stats" id="s-stats"></dl>
+    <p class="bmx-sr" role="status" aria-live="polite" id="live"></p>
+  </section>
+
+  <h2 class="bmx-print-only" id="p-title" hidden></h2>
+  <div class="bmx-scroll bmx-card" style="padding:0" tabindex="0" role="region" aria-label="30-day log">
+    <table class="bmx-tbl" id="log">
+      <thead><tr><th scope="col">Day</th><th scope="col">Taken</th><th scope="col">Sleep 1–5</th><th scope="col">Digestion 1–5</th><th scope="col">Notes</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <div class="bmx-row bmx-noprint" style="margin-top:16px">
+    <button type="button" class="bmx-btn" id="b-print">Print or save as PDF</button>
+    <button type="button" class="bmx-btn bmx-btn--ghost" id="b-csv">Download CSV</button>
+    <button type="button" class="bmx-btn bmx-btn--ghost" id="b-blank">Print a blank sheet</button>
+    <button type="button" class="bmx-btn bmx-btn--ghost" id="b-clear">Start over</button>
+  </div>
+</div>
+
+<section class="bmx-wrap bmx-section bmx-prose bmx-noprint" aria-labelledby="use-h">
+  <h2 id="use-h">How to get something useful out of it</h2>
+  <ul>
+    <li><strong>Log at the same time every day.</strong> Evening works well: you know how the day went.</li>
+    <li><strong>Rate against your normal, not an ideal.</strong> 3 means a usual day for you. 1 is clearly worse, 5 clearly better.</li>
+    <li><strong>Write down what else changed.</strong> Travel, a cold, late nights, a new food, a hard workout. These move sleep and digestion more than most supplements do.</li>
+    <li><strong>Change one thing at a time.</strong> If you start three new things on the same day, the log cannot tell them apart.</li>
+  </ul>
+  <p class="bmx-note">This is a diary, not a test. Week 4 looking better than week 1 does not prove that a product worked, and looking the same does not prove it failed. If something feels wrong, stop and talk to your doctor.</p>
+  <h2>Why 30 days</h2>
+  <p>Gut-focused routines tend to be judged over weeks, not days. Most human studies of bovine colostrum ran for about 4 to 12 weeks, so a single month is a fair first look. We lay out a realistic week-by-week picture in <a href="https://biomixa.com/blogs/news/how-long-does-colostrum-take-to-work">how long colostrum takes to work</a>. If you are new to a dairy-based supplement, a smaller first serving and cool liquid are a gentle start; <a href="https://biomixa.com/blogs/news/how-to-mix-colostrum">here are easy ways to mix colostrum powder</a>.</p>
+</section>
+
+</main>
+<footer class="bmx-wrap bmx-foot">
+  <p class="bmx-fda"><strong>Disclaimer.</strong> These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. Not medical advice — talk to your doctor, especially if pregnant, nursing, or allergic to dairy.</p>
+  <p class="bmx-made">Made by <a href="https://biomixa.com/">biomixa.com</a>. BIOMIXA makes one product, a pure bovine colostrum powder from grass-fed cows.</p>
+  <p>Free and open source (MIT). No sign-up, no cookies, no tracking. Anything you type stays in your browser.</p>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>

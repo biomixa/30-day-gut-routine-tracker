@@ -1,0 +1,9 @@
+.bmx-print-only{display:none}
+#log td{padding:6px 8px}
+#log input[type=checkbox]{width:26px;height:26px;accent-color:var(--green)}
+#log select,#log input[type=text]{font:inherit;font-size:.95rem;border:1px solid var(--line-strong);border-radius:6px;padding:6px 8px;background:#fff;min-height:40px}
+#log input[type=text]{width:100%;min-width:160px}
+#log tr.today{background:var(--tint)}
+#log .d{white-space:nowrap}
+#log .d small{display:block;color:var(--ink-2)}
+@media print{.bmx-print-only{display:block!important}#log select,#log input[type=text]{border:0;-webkit-appearance:none;appearance:none}#log tr{break-inside:avoid}#log td{padding:4px 6px}}
